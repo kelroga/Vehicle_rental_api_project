@@ -1,0 +1,1 @@
+{"version":3,"file":"access.util.js","sourceRoot":"","sources":["../../src/common/access.util.ts"],"names":[],"mappings":";;AAIA,8CAIC;AARD,2CAAoD;AAEpD,mCAA+B;AAE/B,SAAgB,iBAAiB,CAAC,IAAc,EAAE,OAAe;IAC/D,IAAI,IAAI,CAAC,IAAI,KAAK,YAAI,CAAC,KAAK,IAAI,IAAI,CAAC,MAAM,KAAK,OAAO,EAAE,CAAC;QACxD,MAAM,IAAI,2BAAkB,CAAC,uCAAuC,CAAC,CAAC;IACxE,CAAC;AACH,CAAC"}
